@@ -25,6 +25,7 @@ Kitsu is a macOS terminal with a Rust PTY backend and pixel-art themes. You can 
 | :--- | :--- | :--- |
 | **[Dropzone](https://github.com/mstr3sl/dropzone)** | A floating drag-and-drop shelf for files, images, links, and text. | macOS, Windows, Linux |
 | **[StarArchive](https://github.com/mstr3sl/StarArchive)** | An offline archiver with a desktop app, a CLI, and a [documented STAR format](https://github.com/mstr3sl/StarArchive/blob/main/FORMAT.md). | Windows, macOS, Linux |
+| **[StarPad](https://github.com/mstr3sl/StarPad)** | A soundboard with global hotkeys that plays your sounds in games and voice chat. | Windows |
 | **[StarSignal](https://github.com/mstr3sl/StarSignal)** | A dashboard for Discord Rich Presence with reusable presets and activity timers. | Windows |
 
 ## Languages & tools
